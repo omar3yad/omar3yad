@@ -6,7 +6,7 @@
 
 ### Architecting Scalable Software Solutions & AI Integrations
 
-- 🔭 Currently building a **Smart Parking System** and co-founding **EA Tech** (A–Z Software Solutions)
+- 🔭 Currently building a **Smart Parking System**
 - 🌱 Focused on **Backend Architecture** (.NET, Laravel, Django) and **AI / Computer Vision** integration (YOLO, OpenCV)
 - 🎓 Faculty of Computers and Information, Helwan University
 - ⚡ I build clean, responsive interfaces with Bootstrap 5 / React and robust APIs for SaaS products like stadium-booking systems
